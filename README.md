@@ -1,6 +1,6 @@
 # 🧮 C# Simple Calculator
 
-### ⚡ A Modern Windows Forms Desktop Calculator
+### ⚡ A Modern Windows Forms Desktop Calculator01
 
 <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=22&pause=900&color=6C5CE7&center=true&vCenter=true&width=700&lines=Built+with+C%23+%7C+Windows+Forms;Simple+%E2%80%A2+Fast+%E2%80%A2+User-Friendly;Arithmetic+%2B+%25+%2B+%E2%88%9A+%2B+Error+Handling" alt="Typing animation" />
 
